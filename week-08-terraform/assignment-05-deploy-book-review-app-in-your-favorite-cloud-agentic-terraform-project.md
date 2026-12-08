@@ -31,7 +31,7 @@ Prepare the Book Review App project and configure the provided Claude Code Agent
 
 Add a screenshot of the project `CLAUDE.md` showing the three-tier architecture, security boundaries, Terraform requirements, and human-approval rules.
 
-Add your screenshot here.
+![Project `CLAUDE.md`](./screenshots/Capstone-Task0-CLAUDE-md.png)
 
 ---
 
@@ -39,7 +39,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform Engineer subagent configuration.
 
-Add your screenshot here.
+![Terraform Engineer Subagent](./screenshots/AS05-Capstone-Task0-Terraform-Engineer.png)
 
 ---
 
@@ -47,7 +47,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Architecture and Security Reviewer subagent configuration.
 
-Add your screenshot here.
+![Architecture and Security Reviewer Subagent](./screenshots/AS05-Capstone-Task0-Security-Reviewer.png)
 
 ---
 
@@ -55,7 +55,7 @@ Add your screenshot here.
 
 Add a screenshot showing Terraform MCP connected and available.
 
-Add your screenshot here.
+![Terraform MCP Connection](./screenshots/AS05-Capstone-Task0-MCP-Connected.png)
 
 ---
 
@@ -63,7 +63,7 @@ Add your screenshot here.
 
 Add a screenshot showing the configured Claude Code validation hooks.
 
-Add your screenshot here.
+![Validation Hooks](./screenshots/AS05-Capstone-Task0-Hooks.png)
 
 ---
 
@@ -90,7 +90,7 @@ The diagram must show:
 
 ## Architecture Diagram
 
-Add the completed architecture diagram here.
+![Architecture Diagram](./screenshots/AS05-Capstone-Task1-Architecture-Diagram.png)
 
 ---
 
@@ -106,7 +106,7 @@ Create the modular Terraform project and implement the network and security laye
 
 Add a screenshot showing the modular Terraform project structure.
 
-Add your screenshot here.
+![Modular Terraform Project Structure](./screenshots/AS05-Capstone-Task2-Project-Structure.png)
 
 ---
 
@@ -114,7 +114,7 @@ Add your screenshot here.
 
 Add a screenshot showing the six-subnet architecture across two availability locations.
 
-Add your screenshot here.
+![Six-Subnet Architectur](./screenshots/AS05-Capstone-Task2-Six-Subnets.png)
 
 ---
 
@@ -122,7 +122,7 @@ Add your screenshot here.
 
 Add a screenshot showing the public and private tier separation, including routing and security boundaries.
 
-Add your screenshot here.
+![Public and Private Tier Separation](./screenshots/AS05-Capstone-Task2-Tier-Separation.png)
 
 ---
 
@@ -138,7 +138,7 @@ Deploy the public and internal load balancers and the Web and Application comput
 
 Add a screenshot showing the Web and Application compute resources in their required subnets.
 
-Add your screenshot here.
+![Web and Application Compute](./screenshots/AS05-Capstone-Task3-Compute-Resources.png)
 
 ---
 
@@ -146,7 +146,7 @@ Add your screenshot here.
 
 Add a screenshot showing the internet-facing public load balancer.
 
-Add your screenshot here.
+![Public Load Balancer](./screenshots/AS05-Capstone-Task3-Public-ALB.png)
 
 ---
 
@@ -154,7 +154,7 @@ Add your screenshot here.
 
 Add a screenshot showing the private internal load balancer.
 
-Add your screenshot here.
+![Internal Load Balancer](./screenshots/AS05-Capstone-Task3-Internal-ALB.png)
 
 ---
 
@@ -162,7 +162,7 @@ Add your screenshot here.
 
 Add a screenshot showing healthy target groups or backend pools.
 
-Add your screenshot here.
+![Healthy Targets](./screenshots/AS05-Capstone-Task3-Target-Groups-Code.png)
 
 ---
 
@@ -178,7 +178,7 @@ Deploy a private, highly available managed MySQL database with a read replica an
 
 Add a screenshot showing the managed MySQL database deployment.
 
-Add your screenshot here.
+![Managed MySQL Database](./screenshots/AS05-Capstone-Task4-Managed-MySQL.png)
 
 ---
 
@@ -186,7 +186,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Multi-AZ or high-availability configuration.
 
-Add your screenshot here.
+![High Availability](./screenshots/AS05-Capstone-Task4-High-Availability.png)
 
 ---
 
@@ -194,7 +194,7 @@ Add your screenshot here.
 
 Add a screenshot showing the read replica configuration.
 
-Add your screenshot here.
+![Read Replica](./screenshots/AS05-Capstone-Task4-Read-Replica.png)
 
 ---
 
@@ -202,7 +202,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the database is private and accepts MySQL traffic only from the Application Tier.
 
-Add your screenshot here.
+![Private Database Access](./screenshots/AS05-Capstone-Task4-Private-Access.png)
 
 ---
 
@@ -218,7 +218,7 @@ Validate the Terraform configuration, review the execution plan using both Agent
 
 Add a screenshot showing successful `terraform validate` output.
 
-Add your screenshot here.
+![Terraform Validation](./screenshots/AS05-Capstone-Task5-Terraform-Validate.png)
 
 ---
 
@@ -226,7 +226,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform plan output.
 
-Add your screenshot here.
+![Terraform Plan](./screenshots/AS05-Capstone-Task5-Terraform-Plan.png)
 
 ---
 
@@ -234,7 +234,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+![Terraform Apply](./screenshots/AS05-Capstone-Task5-Terraform-Apply.png)
 
 ---
 
@@ -250,7 +250,7 @@ Deploy and configure the Book Review App across the Web, Application, and Databa
 
 Add a screenshot showing the Book Review App homepage through the public endpoint.
 
-Add your screenshot here.
+![ Homepage](./screenshots/AS05-Capstone-Task6-Homepage.png)
 
 ---
 
@@ -258,7 +258,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful login or authentication.
 
-Add your screenshot here.
+![Login or Authentication](./screenshots/AS05-Capstone-Task6-Login.png)
 
 ---
 
@@ -266,7 +266,7 @@ Add your screenshot here.
 
 Add a screenshot showing the book listing or book details.
 
-Add your screenshot here.
+![Book Data](./screenshots/AS05-Capstone-Task6-Book-Data.png)
 
 ---
 
@@ -274,7 +274,7 @@ Add your screenshot here.
 
 Add a screenshot showing the review functionality working successfully.
 
-Add your screenshot here.
+![Review Functionality](./screenshots/AS05-Capstone-Task6-Review.png)
 
 ---
 
@@ -282,7 +282,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the backend or API is working successfully.
 
-Add your screenshot here.
+![Backend or API Evidence](./screenshots/AS05-Capstone-Task6-API.png)
 
 ---
 
@@ -290,11 +290,11 @@ Add your screenshot here.
 
 Add a screenshot showing successful database reads and writes.
 
-Add your screenshot here.
+![Database Reads and Writes](./screenshots/AS05-Capstone-Task6-Database.png)
 
 ## Public Application URL
 
-**Public Application URL / DNS:** Add the working public application URL or load-balancer DNS here
+**Public Application URL / DNS:** (http://book-review-dev-pub-alb-16847811.us-east-1.elb.amazonaws.com)
 
 ---
 
@@ -312,7 +312,7 @@ You do not need to submit your complete Claude Code conversation history. Includ
 
 Add a screenshot showing one useful example of AI-assisted Terraform generation or improvement.
 
-Add your screenshot here.
+![AI-Assisted Terraform Generation](./screenshots)
 
 ---
 
@@ -367,67 +367,67 @@ Reflect on the architecture, Terraform implementation, and Agentic AI workflow. 
 
 ### 1. Why did you separate the Web, Application, and Database tiers?
 
-Write your answer here.
+I separated the application into three tiers to improve security, scalability, and maintainability. The Web Tier handles user requests, the Application Tier processes business logic, and the Database Tier stores application data. This separation also makes it easier to manage and troubleshoot each component independently.
 
 ### 2. Why is the Application Tier private?
 
-Write your answer here.
+The Application Tier is private to prevent direct access from the internet. Requests reach it through the internal Application Load Balancer, which provides a controlled communication path between the Web Tier and the backend.
 
 ### 3. Why is MySQL private?
 
-Write your answer here.
+MySQL is private because the database should not be directly accessible from the internet. Only authorized application resources should be able to communicate with it through the appropriate security group rules. This reduces the database's exposure to unauthorized access.
 
 ### 4. Why are multiple Availability Zones used?
 
-Write your answer here.
+Multiple Availability Zones improve availability and fault tolerance. If one Availability Zone experiences a failure, resources in another zone can continue supporting the application, reducing the risk of a complete service outage.
 
 ### 5. What is the difference between Multi-AZ/high availability and a read replica?
 
-Write your answer here.
+Multi-AZ is mainly designed for high availability. It maintains a standby database in another Availability Zone that can take over during a failure. A read replica maintains a separate copy of the database primarily to handle read traffic and improve read scalability. Multi-AZ focuses on availability, while read replicas focus on read performance and scalability.
 
 ## Terraform
 
 ### 6. How did you divide your Terraform into modules?
 
-Write your answer here.
+I divided the Terraform configuration into reusable modules based on infrastructure responsibilities. This allowed me to manage networking, security, compute resources, load balancing, and database resources separately instead of keeping everything in one large configuration. It also made the infrastructure easier to maintain and understand.
 
 ### 7. How do the modules communicate through variables and outputs?
 
-Write your answer here.
+Modules communicate through input variables and outputs. A module receives values such as subnet IDs, VPC IDs, and security group IDs through variables. It can then expose resource information through outputs for other modules to use. This creates a connection between modules without tightly coupling their configurations.
 
 ### 8. What did you specifically check in `terraform plan`?
 
-Write your answer here.
+I checked which resources Terraform intended to create, update, or destroy before applying changes. I also reviewed resource dependencies, security group rules, subnet configurations, load balancer settings, database exposure, and whether the planned changes matched the intended architecture. This helped me identify potentially unwanted infrastructure changes before deployment.
 
 ## Agentic AI
 
 ### 9. What was the purpose of `CLAUDE.md`?
 
-Write your answer here.
+CLAUDE.md provided Claude Code with project-specific instructions and context. It helped Claude understand the project's architecture, coding conventions, Terraform structure, and development requirements so that its suggestions remained relevant to the project.
 
 ### 10. What work did the Terraform Engineer subagent perform?
 
-Write your answer here.
+The Terraform Engineer subagent focused on the infrastructure code. It helped review the Terraform configuration, identify possible improvements, and provide recommendations around reusable modules, variables, outputs, and infrastructure maintainability. Its suggestions were reviewed before implementation. 
 
 ### 11. What did the Architecture and Security Reviewer identify?
 
-Write your answer here.
+The Architecture and Security Reviewer examined the infrastructure design, communication between tiers, security boundaries, database exposure, and availability. It helped highlight areas that required attention, particularly ensuring that the Application and Database Tiers remained private and that access between resources was properly controlled.
 
 ### 12. Why did you use Terraform MCP instead of relying only on Claude's existing Terraform knowledge?
 
-Write your answer here.
+I used Terraform MCP to give Claude access to more relevant Terraform documentation and structured information. This helped reduce reliance on general model knowledge and made it easier to verify Terraform resources, arguments, and configuration recommendations against documented information.
 
 ### 13. What was the purpose of your validation hooks?
 
-Write your answer here.
+The validation hooks helped automate checks during the development workflow. They were intended to catch potential configuration or code issues early, maintain consistency, and reduce the possibility of introducing errors before changes were reviewed or deployed.
 
 ### 14. Describe one real issue Claude helped you troubleshoot.
 
-Write your answer here.
+I encountered a problem submitting reviews in my Book Review application. The browser initially received a 301 redirect because the frontend Nginx configuration did not handle the /reviews endpoint directly. After inspecting the request and response headers, I added an exact-match Nginx location to forward the request to the internal Application Load Balancer. The next error was caused by an expired JWT, which I resolved by logging in again. The review submission then worked successfully.
 
 ### 15. Describe one recommendation you reviewed, modified, or rejected instead of accepting blindly.
 
-Write your answer here.
+I reviewed the recommendation to make the frontend communicate directly with the internal Application Load Balancer. I did not use that approach because the internal load balancer is not publicly accessible from a user's browser. Instead, I kept the frontend configured to use the public Application Load Balancer and used frontend Nginx to forward API requests internally. This maintained the intended network separation and allowed the browser to communicate through the public endpoint.
 
 ---
 
