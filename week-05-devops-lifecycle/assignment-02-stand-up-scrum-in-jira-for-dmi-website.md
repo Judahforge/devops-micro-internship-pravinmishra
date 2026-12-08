@@ -154,11 +154,11 @@ Locate the Burndown Chart for Sprint 1 so it is ready for later progress trackin
 
 Paste your LinkedIn post URL here:
 
-Add your URL here...
+(https://lnkd.in/p/ezGKU6U2)
 
 #### Screenshot 13 — LinkedIn Post Showing Your Scrum Project Setup and DMI Leaderboard Progress Link
 
-Add your screenshot here.
+![LinkedIn Post Showing Your Scrum Project Setup and DMI Leaderboard Progress Link](./screenshots/LinkedIn-Post.png)
 
 ---
 
